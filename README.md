@@ -38,7 +38,6 @@ El código es privado. Si quieres ver una demostración, escríbeme por [LinkedI
 | Proyecto | Qué es | Tecnología |
 |---|---|---|
 | [Graficos-React](https://github.com/boomcrash/Graficos-React) | Visualización de datos con gráficos interactivos | React, TypeScript |
-| [prueba_krugger](https://github.com/boomcrash/prueba_krugger) | Gestión de proyectos y tareas con autenticación JWT, Swagger y Docker | Java 17, Spring Boot, Next.js, PostgreSQL |
 | [Inventario](https://github.com/boomcrash/Inventario) | Sistema de inventarios con roles administrativos y empresariales | Full stack |
 | [Prediccion-Neumonia](https://github.com/boomcrash/Prediccion-Neumonia) | Detección de neumonía en radiografías con redes neuronales | Python, TensorFlow |
 | [Chat_Bot_IA](https://github.com/boomcrash/Chat_Bot_IA) | Chatbot con inteligencia artificial, base de mi curso de Udemy | Python |
