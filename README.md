@@ -37,11 +37,12 @@ El código es privado. Si quieres ver una demostración, escríbeme por [LinkedI
 
 | Proyecto | Qué es | Tecnología |
 |---|---|---|
+| [Prediccion-Neumonia](https://github.com/boomcrash/Prediccion-Neumonia) | Detección de neumonía en radiografías con redes neuronales convolucionales | Python, TensorFlow |
+| [Chat_Bot_IA](https://github.com/boomcrash/Chat_Bot_IA) | Chatbot con inteligencia artificial, base de mi curso de Udemy | Python, NLP |
+| [Pokemon-Image-Classifier](https://github.com/boomcrash/Pokemon-Image-Classifier) | Clasificación de imágenes con redes neuronales convolucionales | Python, Keras |
 | [Graficos-React](https://github.com/boomcrash/Graficos-React) | Visualización de datos con gráficos interactivos | React, TypeScript |
-| [Inventario](https://github.com/boomcrash/Inventario) | Sistema de inventarios con roles administrativos y empresariales | Full stack |
-| [Prediccion-Neumonia](https://github.com/boomcrash/Prediccion-Neumonia) | Detección de neumonía en radiografías con redes neuronales | Python, TensorFlow |
-| [Chat_Bot_IA](https://github.com/boomcrash/Chat_Bot_IA) | Chatbot con inteligencia artificial, base de mi curso de Udemy | Python |
-| [Aula-Estudiantil](https://github.com/boomcrash/Aula-Estudiantil) | Plataforma web estilo universitario | TypeScript |
+| [Aula-Estudiantil](https://github.com/boomcrash/Aula-Estudiantil) | Plataforma web estilo universitario con API en Flask y PostgreSQL | TypeScript, Python |
+| [DJANGO_API](https://github.com/boomcrash/DJANGO_API) | API REST en Django con MongoDB, consumida desde un front en Vue | Django, MongoDB, Vue |
 
 ## Contacto
 
