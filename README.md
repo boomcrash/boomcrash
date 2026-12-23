@@ -41,8 +41,8 @@ El código es privado. Si quieres ver una demostración, escríbeme por [LinkedI
 | [Chat_Bot_IA](https://github.com/boomcrash/Chat_Bot_IA) | Chatbot con inteligencia artificial, base de mi curso de Udemy | Python, NLP |
 | [Pokemon-Image-Classifier](https://github.com/boomcrash/Pokemon-Image-Classifier) | Clasificación de imágenes con redes neuronales convolucionales | Python, Keras |
 | [Graficos-React](https://github.com/boomcrash/Graficos-React) | Visualización de datos con gráficos interactivos | React, TypeScript |
-| [Aula-Estudiantil](https://github.com/boomcrash/Aula-Estudiantil) | Plataforma web estilo universitario con API en Flask y PostgreSQL | TypeScript, Python |
-| [DJANGO_API](https://github.com/boomcrash/DJANGO_API) | API REST en Django con MongoDB, consumida desde un front en Vue | Django, MongoDB, Vue |
+| [Aula-Estudiantil](https://github.com/boomcrash/Aula-Estudiantil) | Aula virtual con módulos de estudiante, docente y administración | Angular, TypeScript, Firebase |
+| [Prediccion-accidentes-cerebrovasculares](https://github.com/boomcrash/Prediccion-accidentes-cerebrovasculares) | Modelo de riesgo de ACV con Random Forest | Python, scikit-learn |
 
 ## Contacto
 
