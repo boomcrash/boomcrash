@@ -26,6 +26,7 @@ Ahora me estoy certificando en **AI Governance**, para que lo que construyo sea 
 - **AI Governance:** en preparación.
 
 <br clear="left"/>
+
 ## Stack
 
 <p>
