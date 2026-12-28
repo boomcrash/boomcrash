@@ -18,6 +18,14 @@ Ahora me estoy certificando en **AI Governance**, para que lo que construyo sea 
 - Chatbots y asistentes con IA, desde modelos propios hasta APIs de LLMs.
 - Autor del curso de Udemy [Chat Bot con Inteligencia Artificial](https://www.udemy.com/course/chat-bot-con-inteligencia-artificial/).
 
+## Certificaciones
+
+<a href="https://verify.certiprof.com/es?id=113471896"><img src="./assets/certiprof-aiam.png" height="130" align="left" alt="CertiProf AI Agent Manager (AIAM)"/></a>
+
+- **AI Agent Manager (AIAM)**, [CertiProf](https://verify.certiprof.com/es?id=113471896). Emitida en nov. 2026, vigente hasta nov. 2029. [Verificar certificado](https://verify.certiprof.com/es?id=113471896).
+- **AI Governance:** en preparación.
+
+<br clear="left"/>
 ## Stack
 
 <p>
